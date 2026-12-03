@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">Pushups</string>
+    <string name="app_name">Push-up Alarm</string>
+    <string name="lock_service_label">Push-up Alarm lock</string>
+    <string name="lock_service_desc">Only active while an alarm is ringing: keeps you inside the alarm screen until you finish your push-ups. It does not read or store any screen content.</string>
 </resources>
